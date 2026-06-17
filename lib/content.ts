@@ -61,14 +61,15 @@ export const FOUNDER = {
   },
 };
 
-/** id doubles as the icon key (see components/CategoryIcon.tsx) */
+/** id doubles as the icon key (see components/CategoryIcon.tsx). desc weaves
+ *  product-category keywords in naturally. */
 export const CATEGORIES = [
-  { id: 'home', name: { en: 'Home Essentials', ar: 'مستلزمات المنزل' }, from: '1 QAR' },
-  { id: 'electronics', name: { en: 'Electronics', ar: 'إلكترونيات' }, from: '5 QAR' },
-  { id: 'kitchen', name: { en: 'Kitchen & Dining', ar: 'المطبخ' }, from: '2 QAR' },
-  { id: 'toys', name: { en: 'Toys & Kids', ar: 'ألعاب وأطفال' }, from: '3 QAR' },
-  { id: 'fashion', name: { en: 'Fashion', ar: 'أزياء' }, from: '10 QAR' },
-  { id: 'seasonal', name: { en: 'Seasonal Deals', ar: 'عروض الموسم' }, from: '1 QAR' },
+  { id: 'home', name: { en: 'Home Essentials', ar: 'مستلزمات المنزل' }, from: '1 QAR', desc: { en: 'Cheap household items, home decor & cleaning supplies', ar: 'مستلزمات منزلية رخيصة وديكورات ومواد تنظيف' } },
+  { id: 'electronics', name: { en: 'Electronics', ar: 'إلكترونيات' }, from: '5 QAR', desc: { en: 'Affordable electronics & everyday gadgets', ar: 'إلكترونيات وأجهزة يومية بأسعار مناسبة' } },
+  { id: 'kitchen', name: { en: 'Kitchen & Dining', ar: 'المطبخ' }, from: '2 QAR', desc: { en: 'Affordable kitchenware & cheap kitchen utensils', ar: 'أدوات مطبخ وأواني بأسعار مناسبة' } },
+  { id: 'toys', name: { en: 'Toys & Kids', ar: 'ألعاب وأطفال' }, from: '3 QAR', desc: { en: 'Cheap toys & kids items the whole family loves', ar: 'ألعاب ومستلزمات أطفال رخيصة' } },
+  { id: 'fashion', name: { en: 'Fashion', ar: 'أزياء' }, from: '10 QAR', desc: { en: 'Affordable fashion & accessories', ar: 'أزياء وإكسسوارات بأسعار مناسبة' } },
+  { id: 'seasonal', name: { en: 'Seasonal Deals', ar: 'عروض الموسم' }, from: '1 QAR', desc: { en: 'Ramadan, Eid & back-to-school supplies, party items', ar: 'مستلزمات رمضان والعيد والعودة للمدارس والحفلات' } },
 ];
 
 export const PRICES = ['1 QAR', '2 QAR', '3 QAR', '5 QAR', '10 QAR', '20 QAR'];

@@ -48,6 +48,7 @@ export function Hero() {
         <p className={`eyebrow mb-6 ${r(0)}`} style={d(0)}>{t(UI.heroEyebrow, lang)}</p>
 
         <h1 className="display text-[clamp(3rem,9vw,7rem)]">
+          <span className="sr-only">Doha Center — Qatar&apos;s discount store for cheap, everyday shopping. </span>
           <span className={`block ${r(1)}`} style={d(1)}>Shop More.</span>
           <span className={`block text-brand ${r(2)}`} style={d(2)}>Pay Less.</span>
         </h1>

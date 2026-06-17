@@ -23,6 +23,7 @@ export function Categories() {
                   <CategoryIcon id={c.id} className="h-7 w-7" />
                 </span>
                 <h3 className="text-2xl">{t(c.name, lang)}</h3>
+                <p className="mt-2 text-sm text-ink-2">{t(c.desc, lang)}</p>
                 <div className="mt-auto flex items-center justify-between pt-6">
                   <span className="pill pill-gold">from {c.from}</span>
                   <span className="text-brand-deep transition-transform duration-300 group-hover:translate-x-1" aria-hidden>→</span>

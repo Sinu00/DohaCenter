@@ -34,7 +34,7 @@ export function Nav() {
     <>
       <header className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${scrolled ? 'nav-frost' : 'bg-transparent'}`}>
         <nav className="container flex items-center justify-between" style={{ height: 'var(--nav-h)' }} aria-label="Primary">
-          <a href="#top" data-scroll-to="top" aria-label="Doha Center home" className="shrink-0">
+          <a href="/" data-scroll-to="top" aria-label="Doha Center home" className="shrink-0">
             <LogoImage className="h-12 w-auto" priority />
           </a>
 
@@ -43,7 +43,7 @@ export function Nav() {
               <li key={l.id}>
                 <a
                   data-scroll-to={l.id}
-                  href={`#${l.id}`}
+                  href={`/#${l.id}`}
                   className={`relative py-2 text-[15px] font-semibold transition-colors ${
                     active === l.id ? 'text-brand-deep' : 'text-ink-2 hover:text-ink'
                   }`}
@@ -70,7 +70,7 @@ export function Nav() {
               <span className={lang === 'ar' ? 'text-brand-deep' : ''}>عربي</span>
             </button>
 
-            <a href="#visit" data-scroll-to="visit" className="btn btn-primary hidden h-10 !px-5 !py-0 sm:inline-flex">
+            <a href="/#visit" data-scroll-to="visit" className="btn btn-primary hidden h-10 !px-5 !py-0 sm:inline-flex">
               {t(UI.findStore, lang)}
             </a>
 
@@ -99,7 +99,7 @@ export function Nav() {
           <a
             key={l.id}
             data-scroll-to={l.id}
-            href={`#${l.id}`}
+            href={`/#${l.id}`}
             onClick={() => setOpen(false)}
             className="display text-4xl text-ink transition-colors hover:text-brand-deep"
             style={{ transform: open ? 'translateY(0)' : 'translateY(20px)', opacity: open ? 1 : 0, transition: `all .45s var(--ease) ${0.05 * i + 0.05}s` }}
@@ -107,7 +107,7 @@ export function Nav() {
             {lang === 'ar' ? l.ar : l.en}
           </a>
         ))}
-        <a href="#visit" data-scroll-to="visit" onClick={() => setOpen(false)} className="btn btn-primary mt-4">
+        <a href="/#visit" data-scroll-to="visit" onClick={() => setOpen(false)} className="btn btn-primary mt-4">
           {t(UI.findStore, lang)}
         </a>
       </div>
